@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="HESccmGz8hg_dftwj8ynqnFY2fNZpJ9VfKGwo3sAfIE">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — JSON Validator, Formatter &amp; Diff Questions | SP JSON Studio — SP Siam Ahmed Project</title>
+<meta name="description" content="Is my JSON uploaded? Why does JSON need double quotes? What is the difference between format and minify? Answers to common SP JSON Studio questions. An SP Siam Ahmed project.">
+<link rel="canonical" href="https://spiamahmed69.github.io/sp-json-studio/faq.html">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SP Siam Ahmed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FAQ — JSON Validator, Formatter &amp; Diff Questions | SP JSON Studio — SP Siam Ahmed Project">
+<meta property="og:description" content="Is my JSON uploaded? Why does JSON need double quotes? What is the difference between format and minify? Answers to common questions. A Nlith Agency project.">
+<meta property="og:url" content="https://spiamahmed69.github.io/sp-json-studio/faq.html">
+<meta property="og:image" content="https://spiamahmed69.github.io/sp-json-studio/favicon.svg">
+<meta property="og:site_name" content="SP JSON Studio">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FAQ | SP JSON Studio">
+<meta name="twitter:description" content="Common questions about the JSON validator, formatter and diff — answered honestly.">
+<meta name="theme-color" content="#0D1117">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"SP JSON Studio","url":"https://spiamahmed69.github.io/sp-json-studio/faq.html","description":"Frequently asked questions about SP JSON Studio: privacy, error positions, formatting, queries and the structural diff.","applicationCategory":"DeveloperApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"SP Siam Ahmed","jobTitle":"Full Stack Web Developer","worksFor":{"@type":"Organization","name":"Nlith Agency","url":"https://nlith-agency.netlify.app/"}}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my JSON uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. SP JSON Studio has no server. Every check, format, query and diff runs locally in your browser with JavaScript, so nothing you paste leaves your device."}},{"@type":"Question","name":"Why does the validator reject single quotes?","acceptedAnswer":{"@type":"Answer","text":"JSON is a strict format: strings and keys must use double quotes, and trailing commas are not allowed. JavaScript object literals are more relaxed, but JSON is not. The error box shows the exact line and column so you can fix it."}},{"@type":"Question","name":"What is the difference between Format and Minify?","acceptedAnswer":{"@type":"Answer","text":"Format pretty-prints JSON with a 2-space indent so a person can read it. Minify removes all unnecessary whitespace so the JSON is as small as possible for code, URLs and API requests. Both keep the data identical."}},{"@type":"Question","name":"What can the path query do?","acceptedAnswer":{"@type":"Answer","text":"It is a simple dot-path lookup, for example user.name or users[0].name. It is not full JSONPath — it does not support wildcards, filters or recursive search, and the page says so."}},{"@type":"Question","name":"How does the Compare tool work?","acceptedAnswer":{"@type":"Answer","text":"It compares two parsed JSON values key by key, recursively, and lists added, removed and changed keys. It is a simple structural diff, not a line-by-line text diff."}},{"@type":"Question","name":"Where does Save in browser store my JSON?","acceptedAnswer":{"@type":"Answer","text":"In your browser's own localStorage, on your device only. It is restored when you reopen the page in the same browser. Clearing the site's storage removes it."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://spiamahmed69.github.io/sp-json-studio/"},{"@type":"ListItem","position":2,"name":"FAQ","item":"https://spiamahmed69.github.io/sp-json-studio/faq.html"}]}]}</script>
+</head>
+<body>
+<div class="terminal-bar" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4c-2 0-3 1.2-3 2.5 0 1.6 1.5 2 2.5 2.8.9.7 1.5 1.2 1.5 2.7s-.6 2-1.5 2.7C6.5 15.5 5 16 5 17.5 5 18.8 6 20 8 20"/><path d="M16 4c2 0 3 1.2 3 2.5 0 1.6-1.5 2-2.5 2.8-.9.7-1.5 1.2-1.5 2.7s.6 2 1.5 2.7c1 .8 2.5 1.3 2.5 2.8 0 1.3-1 2.5-3 2.5"/></svg></span><span><b>SP JSON Studio</b><span>Validate · Format · Explore</span></span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html">Studio</a><a href="features.html">Features</a><a href="how-to.html">How to use</a><a href="faq.html" aria-current="page">FAQ</a><a href="developer.html">Developer</a>
+</nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<p class="eyebrow">FAQ · SP JSON Studio</p>
+<h1>Frequently asked questions</h1>
+<p class="lead">Honest answers about privacy, errors, formatting, queries and the diff.</p>
+</div></section>
+<div class="wrap">
+<div class="faq-item"><h3>Is my JSON uploaded to a server?</h3><p>No. SP JSON Studio has no server. Every check, format, query and diff runs locally in your browser with JavaScript, so nothing you paste leaves your device.</p></div>
+<div class="faq-item"><h3>Why does the validator reject single quotes?</h3><p>JSON is a strict format: strings and keys must use double quotes, and trailing commas are not allowed. JavaScript object literals are more relaxed, but JSON is not. The error box shows the exact line and column so you can fix it.</p></div>
+<div class="faq-item"><h3>What is the difference between Format and Minify?</h3><p>Format pretty-prints JSON with a 2-space indent so a person can read it. Minify removes all unnecessary whitespace so the JSON is as small as possible for code, URLs and API requests. Both keep the data identical.</p></div>
+<div class="faq-item"><h3>What can the path query do?</h3><p>It is a simple dot-path lookup, for example <code>user.name</code> or <code>users[0].name</code>. It is not full JSONPath — it does not support wildcards, filters or recursive search, and the page says so.</p></div>
+<div class="faq-item"><h3>How does the Compare tool work?</h3><p>It compares two parsed JSON values key by key, recursively, and lists added, removed and changed keys. It is a simple structural diff, not a line-by-line text diff.</p></div>
+<div class="faq-item"><h3>Where does "Save in browser" store my JSON?</h3><p>In your browser's own localStorage, on your device only. It is restored when you reopen the page in the same browser. Clearing the site's storage removes it.</p></div>
+<div class="faq-item"><h3>Why can't I see a table for my JSON?</h3><p>Table view needs an array of objects — one row per object, one column per key. If your JSON is a single object, a plain array, or an array of mixed values, the page explains why instead of showing a broken table.</p></div>
+<div class="faq-item"><h3>Is SP JSON Studio really free?</h3><p>Yes. There is no account, no paywall and no usage limit. It is one of the SP Siam Ahmed Projects, built with plain HTML, CSS and JavaScript.</p></div>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><h3>SP JSON Studio</h3><p>Validate, format, minify, sort, explore and compare JSON in your browser. Your JSON never leaves your device — nothing is uploaded.</p></div>
+<div><h3>Explore</h3><ul><li><a href="index.html">Studio</a></li><li><a href="features.html">Features</a></li><li><a href="how-to.html">How to use</a></li><li><a href="faq.html">FAQ</a></li><li><a href="developer.html">Developer</a></li></ul></div>
+<div><h3>Project</h3><ul><li><a href="https://github.com/spiamahmed69/sp-json-studio">GitHub repository</a></li><li><a href="https://nlith-agency.netlify.app/">Nlith Agency</a></li><li><a href="https://spiamahmed69.github.io/sp-json-studio/sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<p class="credit">Developed by SP Siam Ahmed — Full Stack Web Developer, CEO Nlith Agency. Project by Nlith Agency — <a href="https://nlith-agency.netlify.app/">https://nlith-agency.netlify.app/</a>. Part of the SP Siam Ahmed Projects collection. View the project on GitHub: <a href="https://github.com/spiamahmed69/sp-json-studio">github.com/spiamahmed69/sp-json-studio</a>.</p>
+</div></footer>
+</body>
+</html>

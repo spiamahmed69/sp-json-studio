@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="HESccmGz8hg_dftwj8ynqnFY2fNZpJ9VfKGwo3sAfIE">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Validate, Format &amp; Explore JSON Online | SP JSON Studio — SP Siam Ahmed Project</title>
+<meta name="description" content="Validate JSON with exact line and column errors, format, minify, sort keys, explore a collapsible tree, query paths and compare two JSON files — free in your browser. An SP Siam Ahmed project.">
+<link rel="canonical" href="https://spiamahmed69.github.io/sp-json-studio/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="SP Siam Ahmed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Validate, Format &amp; Explore JSON Online | SP JSON Studio — SP Siam Ahmed Project">
+<meta property="og:description" content="Validate JSON with exact error positions, format, minify, sort keys, tree and table views, path queries and a structural diff — free in your browser. A Nlith Agency project.">
+<meta property="og:url" content="https://spiamahmed69.github.io/sp-json-studio/">
+<meta property="og:image" content="https://spiamahmed69.github.io/sp-json-studio/favicon.svg">
+<meta property="og:site_name" content="SP JSON Studio">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Validate, Format &amp; Explore JSON Online | SP JSON Studio">
+<meta name="twitter:description" content="JSON validator, formatter, tree explorer, path query and diff — free in your browser, nothing uploaded.">
+<meta name="theme-color" content="#0D1117">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"SP JSON Studio","url":"https://spiamahmed69.github.io/sp-json-studio/","description":"Validate JSON with exact line and column errors, format, minify, sort keys, explore a collapsible tree, view arrays as tables, query dot paths and compare two JSON values — free in the browser.","applicationCategory":"DeveloperApplication","operatingSystem":"Web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"SP Siam Ahmed","jobTitle":"Full Stack Web Developer","worksFor":{"@type":"Organization","name":"Nlith Agency","url":"https://nlith-agency.netlify.app/"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://spiamahmed69.github.io/sp-json-studio/"}]}]}</script>
+</head>
+<body>
+<div class="terminal-bar" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to the JSON studio</a>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4c-2 0-3 1.2-3 2.5 0 1.6 1.5 2 2.5 2.8.9.7 1.5 1.2 1.5 2.7s-.6 2-1.5 2.7C6.5 15.5 5 16 5 17.5 5 18.8 6 20 8 20"/><path d="M16 4c2 0 3 1.2 3 2.5 0 1.6-1.5 2-2.5 2.8-.9.7-1.5 1.2-1.5 2.7s.6 2 1.5 2.7c1 .8 2.5 1.3 2.5 2.8 0 1.3-1 2.5-3 2.5"/></svg></span><span><b>SP JSON Studio</b><span>Validate · Format · Explore</span></span></a>
+<nav class="main-nav" aria-label="Main navigation">
+<a href="index.html" aria-current="page">Studio</a><a href="features.html">Features</a><a href="how-to.html">How to use</a><a href="faq.html">FAQ</a><a href="developer.html">Developer</a>
+</nav></div></header>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="hero-grid"><div>
+<p class="eyebrow">Developer tool · JSON · A Nlith Agency project</p>
+<h1>JSON that finally tells you where it broke</h1>
+<p class="lead">Paste your JSON and SP JSON Studio validates it as you type, points at the exact line and column of the error, formats it cleanly, and lets you explore it as a tree, a table or a path query. Everything runs in your browser — nothing is uploaded anywhere.</p>
+<div class="chips"><span class="chip"><b>100%</b> client-side</span><span class="chip">No sign-up</span><span class="chip">No file upload</span><span class="chip">Free forever</span></div>
+</div><div class="hero-card" aria-label="Example JSON"><span class="k">{</span><br>&nbsp;&nbsp;<span class="k">"name"</span>: <span class="s">"SP JSON Studio"</span>,<br>&nbsp;&nbsp;<span class="k">"valid"</span>: <span class="b">true</span>,<br>&nbsp;&nbsp;<span class="k">"errors"</span>: <span class="b">null</span>,<br>&nbsp;&nbsp;<span class="k">"tools"</span>: [<span class="s">"format"</span>, <span class="s">"tree"</span>, <span class="s">"diff"</span>],<br>&nbsp;&nbsp;<span class="k">"nodes"</span>: <span class="n">42</span><br><span class="k">}</span></div></div></div></section>
+
+<div class="wrap">
+<div class="notice" id="notice" role="status" hidden></div>
+
+<section class="panel" aria-labelledby="editor-h">
+<h2 id="editor-h"><span class="dot" aria-hidden="true"></span>JSON editor</h2>
+<p class="sub">Paste or type JSON below. Validation runs as you type — Tab inserts two spaces.</p>
+<div class="editor-wrap">
+<div class="gutter" id="gutter" aria-hidden="true"><div>1</div></div>
+<textarea id="jsonInput" spellcheck="false" placeholder='Paste your JSON here, for example:&#10;{&#10;  "name": "SP JSON Studio",&#10;  "valid": true&#10;}' aria-label="JSON editor"></textarea>
+</div>
+<div class="statusbar" id="statusLine"><span>Empty — paste or type some JSON to begin.</span><span>0 lines · 0 B</span><span id="savedNote"></span></div>
+<div class="errbox" id="errorBox" hidden>
+<h3 id="errorLine">Error</h3>
+<p id="errorText"></p>
+</div>
+<div class="btn-row">
+<button type="button" class="btn primary" id="formatBtn">Format</button>
+<button type="button" class="btn" id="minifyBtn">Minify</button>
+<button type="button" class="btn" id="sortBtn">Sort keys</button>
+<button type="button" class="btn" id="validateBtn">Validate</button>
+<button type="button" class="btn" id="copyBtn">Copy</button>
+<button type="button" class="btn" id="downloadBtn">Download .json</button>
+<button type="button" class="btn" id="sampleBtn">Load sample</button>
+<label class="btn upload-btn" for="uploadInput">Upload .json file</label>
+<input type="file" id="uploadInput" accept=".json,application/json" hidden>
+<button type="button" class="btn lime" id="saveBtn">Save in browser</button>
+<button type="button" class="btn danger" id="clearBtn">Clear</button>
+</div>
+<div class="checkline">
+<label><input type="checkbox" id="recursiveSort" checked> Sort keys recursively (nested objects too)</label>
+</div>
+</section>
+
+<section class="panel" aria-labelledby="tree-h">
+<h2 id="tree-h"><span class="dot" aria-hidden="true"></span>Tree view <span class="sub" id="treeCount" style="font-size:.85rem"></span></h2>
+<p class="sub">Your JSON as a collapsible tree. Click a triangle to expand or collapse a branch — types are shown next to every value.</p>
+<div class="tree-tools">
+<button type="button" class="btn ghost" id="expandAllBtn">Expand all</button>
+<button type="button" class="btn ghost" id="collapseAllBtn">Collapse all</button>
+</div>
+<div class="tree" id="treeView"><p class="empty-note">Nothing to show yet — paste some JSON above.</p></div>
+</section>
+
+<section class="panel" aria-labelledby="table-h">
+<h2 id="table-h"><span class="dot" aria-hidden="true"></span>Table view</h2>
+<p class="sub">When your JSON is an array of objects, it appears here as a table. Other shapes cannot be shown as a table — the note below says why.</p>
+<p class="sub" id="tableNote"></p>
+<div class="table-wrap" id="tableWrap"></div>
+</section>
+
+<section class="panel" aria-labelledby="query-h">
+<h2 id="query-h"><span class="dot" aria-hidden="true"></span>Path query</h2>
+<p class="sub">A simple dot-path lookup — for example <code>user.name</code> or <code>users[0].name</code>. This is a simple path lookup, not full JSONPath.</p>
+<div class="field">
+<label for="queryInput">Path</label>
+<input type="text" id="queryInput" placeholder="user.name  or  books[0].title" spellcheck="false" autocomplete="off">
+</div>
+<div class="btn-row"><button type="button" class="btn primary" id="runQueryBtn">Run query</button></div>
+<div class="query-result" id="queryResult" hidden></div>
+</section>
+
+<section class="panel" aria-labelledby="diff-h">
+<h2 id="diff-h"><span class="dot" aria-hidden="true"></span>Compare two JSON values</h2>
+<p class="sub">Paste a second JSON below and get a simple structural diff — added, removed and changed keys, checked recursively. This is a structural diff, not a line-by-line diff.</p>
+<div class="field">
+<label for="compareInput">Second JSON</label>
+<textarea id="compareInput" spellcheck="false" placeholder='Paste the second JSON here, for example:&#10;{&#10;  "name": "SP JSON Studio",&#10;  "valid": false&#10;}' aria-label="Second JSON for comparison"></textarea>
+</div>
+<div class="btn-row"><button type="button" class="btn primary" id="runDiffBtn">Compare</button></div>
+<p class="diff-summary" id="diffSummary"></p>
+<ul class="diff-list" id="diffList"></ul>
+</section>
+
+<section class="panel" aria-labelledby="privacy-h">
+<h2 id="privacy-h"><span class="dot" aria-hidden="true"></span>Your data stays on your device</h2>
+<p style="margin-bottom:0">SP JSON Studio has no server and no account. Every check, format, query and diff happens inside your browser with JavaScript. Nothing you paste is sent anywhere, and the "Save in browser" button only stores text in your own browser's localStorage — clearing it removes it.</p>
+</section>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid">
+<div><h3>SP JSON Studio</h3><p>Validate, format, minify, sort, explore and compare JSON in your browser. Your JSON never leaves your device — nothing is uploaded.</p></div>
+<div><h3>Explore</h3><ul><li><a href="index.html">Studio</a></li><li><a href="features.html">Features</a></li><li><a href="how-to.html">How to use</a></li><li><a href="faq.html">FAQ</a></li><li><a href="developer.html">Developer</a></li></ul></div>
+<div><h3>Project</h3><ul><li><a href="https://github.com/spiamahmed69/sp-json-studio">GitHub repository</a></li><li><a href="https://nlith-agency.netlify.app/">Nlith Agency</a></li><li><a href="https://spiamahmed69.github.io/sp-json-studio/sitemap.xml">Sitemap</a></li></ul></div>
+</div>
+<p class="credit">Developed by SP Siam Ahmed — Full Stack Web Developer, CEO Nlith Agency. Project by Nlith Agency — <a href="https://nlith-agency.netlify.app/">https://nlith-agency.netlify.app/</a>. Part of the SP Siam Ahmed Projects collection. View the project on GitHub: <a href="https://github.com/spiamahmed69/sp-json-studio">github.com/spiamahmed69/sp-json-studio</a>.</p>
+</div></footer>
+<script src="js/modules/jsoncore.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
